@@ -1,0 +1,15 @@
+{
+  "tune": "O Holy Night (Cantique de Noel, Adam)",
+  "slug": "o-holy-night",
+  "source_title": "De La Salle Hymnal for Catholic Schools and Choirs",
+  "source_editor_or_publisher": "Christian Brothers; New York: La Salle Bureau",
+  "source_year": 1913,
+  "source_number_or_page": "No. 8 'O Holy Night' (Adam), printed pp. 8-9",
+  "source_is_hymnal": true,
+  "scan_url": "https://archive.org/details/delasallehymnalf00chri/page/n19/mode/2up",
+  "transcription": "self-transcribed from scan",
+  "transcription_license": "Public domain. Source edition published before 1926 (PD in the US); melody-only transcription is a faithful mechanical reproduction with no new authorship, released as public domain (CC0 intent).",
+  "license_evidence_url": "https://archive.org/details/delasallehymnalf00chri",
+  "notes": "C major, 4/4 (C) as printed; one stanza incl. 'Fall on your knees' section. Same source edition as the Open Hymnal Project file (https://openhymnal.org/Abc/O_Holy_Night-Cantique_de_Noel-Minuit_Chretiens.abc, PD); rhythms re-read from scan, ties merged. Printed rests kept.",
+  "confidence": "high"
+}

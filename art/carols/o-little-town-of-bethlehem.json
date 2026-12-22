@@ -1,0 +1,15 @@
+{
+  "tune": "O Little Town of Bethlehem (St. Louis)",
+  "slug": "o-little-town-of-bethlehem",
+  "source_title": "The Methodist Hymnal: Official hymnal of the Methodist Episcopal Church and the Methodist Episcopal Church, South",
+  "source_editor_or_publisher": "Eaton & Mains / Smith & Lamar",
+  "source_year": 1905,
+  "source_number_or_page": "No. 121 (ST. LOUIS), p. 90",
+  "source_is_hymnal": true,
+  "scan_url": "https://hymnary.org/page/fetch/MHOH1905/90/high",
+  "transcription": "self-transcribed from scan",
+  "transcription_license": "Public domain: melody-only transcription made by us directly from a pre-1926 printed scan (underlying tune and printed edition both public domain); our transcription is dedicated to the public domain.",
+  "license_evidence_url": "https://hymnary.org/hymn/MHOH1905/page/90",
+  "notes": "Cross-checked against Open Hymnal Project score (openhymnal.org, OpenHymnal2026.11.abc; file header and entry state 'copyright: public domain'); OH is in F (from Chapel Hymnal 1898/Lutheran Worship 1982); transposed it agrees note-for-note with the 1905 scan, which is in G and is what we ship. 4/4 with quarter pickup. Amen omitted.",
+  "confidence": "high"
+}

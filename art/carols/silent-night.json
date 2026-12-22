@@ -1,0 +1,15 @@
+{
+  "tune": "Silent Night (Stille Nacht)",
+  "slug": "silent-night",
+  "source_title": "The Hymnal, as authorized and approved by the General Convention of the Protestant Episcopal Church in the USA",
+  "source_editor_or_publisher": "Protestant Episcopal Church (Church Pension Fund / H. W. Gray)",
+  "source_year": 1916,
+  "source_number_or_page": "No. 546 'Holy Night' (Gruber, harm. Reinecke), printed p. 696",
+  "source_is_hymnal": true,
+  "scan_url": "https://hymnary.org/page/fetch/EH1916/771/high",
+  "transcription": "self-transcribed from scan",
+  "transcription_license": "Public domain. Source edition published before 1926 (PD in the US); melody-only transcription is a faithful mechanical reproduction with no new authorship, released as public domain (CC0 intent).",
+  "license_evidence_url": "https://hymnary.org/page/fetch/EH1916/771/high",
+  "notes": "Bb major, 6/4 as printed. Cross-checked against Open Hymnal Project 'Silent Night' (PD per https://openhymnal.org/copying.html; OH source 'Concordia Kinderchoere' 1908, Bb 3/4) - same pitches, durations doubled to match the 1916 6/4 notation. Amen omitted.",
+  "confidence": "high"
+}

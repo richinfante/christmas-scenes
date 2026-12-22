@@ -1,0 +1,66 @@
+# XcodeGen spec. Regenerate with: xcodegen generate
+name: TheVibe
+options:
+  bundleIdPrefix: com.infantetech
+  createIntermediateGroups: true
+  deploymentTarget:
+    iOS: "18.0"
+    tvOS: "18.0"
+    macOS: "15.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "2"
+    DEVELOPMENT_TEAM: 7A264T7MNQ  # Infante Technologies LLC
+targets:
+  # Audio DSP runs on the real-time render thread, so it is always built optimized
+  # (an -Onone build can't keep up and the output breaks up).
+  VibeAudio:
+    type: framework
+    platform: auto
+    supportedDestinations: [tvOS, iOS, macOS]
+    sources: [VibeAudio]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.infantetech.christmasvibes.audio
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_OPTIMIZATION_LEVEL: "-O"
+        SWIFT_COMPILATION_MODE: wholemodule
+        SKIP_INSTALL: YES
+  TheVibe:
+    type: application
+    platform: auto
+    supportedDestinations: [tvOS, iOS, macOS]
+    sources:
+      - path: TheVibe
+        excludes:
+          - "Resources/Scenes"
+      # Folder reference so scene packs keep their Scenes/<id>/ layout in the bundle.
+      - path: TheVibe/Resources/Scenes
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - target: VibeAudio
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.infantetech.christmasvibes
+        PRODUCT_NAME: Christmas Scenes
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Christmas Scenes
+        INFOPLIST_KEY_NSAppleMusicUsageDescription: Play an Apple Music playlist alongside the scenes.
+        # No non-exempt encryption (only Apple's HTTPS via MusicKit): skips the export-compliance prompt.
+        INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIRequiresFullScreen: YES
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.entertainment
+        TARGETED_DEVICE_FAMILY: "1,2,3"
+        ENABLE_APP_SANDBOX: YES
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_STYLE: Automatic
+        # Icons: see tools/make_icons.py
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        "ASSETCATALOG_COMPILER_APPICON_NAME[sdk=appletvos*]": "App Icon & Top Shelf Image"
+        "ASSETCATALOG_COMPILER_APPICON_NAME[sdk=appletvsimulator*]": "App Icon & Top Shelf Image"
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks"
+        "LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]": "$(inherited) @executable_path/../Frameworks"

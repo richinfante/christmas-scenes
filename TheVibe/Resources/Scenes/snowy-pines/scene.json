@@ -1,0 +1,50 @@
+{
+  "id": "snowy-pines",
+  "title": "Snow in the Pines",
+  "subtitle": "A moonlit clearing, deep in the forest",
+  "plate": "plate.jpg",
+  "thumbnail": "thumb.jpg",
+  "overscan": 1.12,
+  "layers": [
+    {
+      "kind": "snow",
+      "density": 0.55,
+      "wind": 0.12,
+      "depths": [
+        0.0,
+        0.18
+      ],
+      "top": -0.02,
+      "bottom": 0.8,
+      "mask": "mask_snow_far.png"
+    },
+    {
+      "kind": "snow",
+      "density": 0.7,
+      "wind": 0.12,
+      "depths": [
+        0.5
+      ],
+      "top": -0.05,
+      "bottom": 1.05,
+      "parallax": 0.12
+    },
+    {
+      "kind": "snow",
+      "density": 0.3,
+      "wind": 0.12,
+      "depths": [
+        1.0
+      ],
+      "top": -0.08,
+      "bottom": 1.1,
+      "parallax": 0.3
+    }
+  ],
+  "audio": {
+    "music": [
+      "christmas"
+    ],
+    "ambience": []
+  }
+}

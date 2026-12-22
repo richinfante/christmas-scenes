@@ -1,0 +1,15 @@
+{
+  "tune": "Deck the Halls (Nos Galan)",
+  "slug": "deck-the-halls",
+  "source_title": "The National Song Book",
+  "source_editor_or_publisher": "Charles Villiers Stanford, ed.; London: Boosey & Co.",
+  "source_year": 1906,
+  "source_number_or_page": "'New Year's Eve (Nos Galan)', p. 199",
+  "source_is_hymnal": false,
+  "scan_url": "https://archive.org/details/nationalsongbook00stan_0/page/n220/mode/1up",
+  "transcription": "self-transcribed from scan",
+  "transcription_license": "Public domain: melody-only transcription made directly from a pre-1926 printed edition; the underlying melody is public domain and no copyrightable editorial content is reproduced.",
+  "license_evidence_url": "https://archive.org/details/nationalsongbook00stan_0",
+  "notes": "Welsh air NOS GALAN with Oxenford's English words ('Soon the hoar old year will leave us'), not the 'Deck the hall' text, but the same melody. E major, common time, voice line only. This edition differs slightly from the modern US tune: bar 2 is E E G# E (not E F# G# E), the third phrase's 'Fal la la' bar is G# G#/A/ B e, and the last 'Fal la' bar is F#/ c#/ A/ F#/ B. A/. Rests at phrase ends follow the print. Not found in pre-1926 hymnals, so a songbook was used.",
+  "confidence": "high"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "pines-stag",
+  "title": "The Stag",
+  "subtitle": "Something watching from the clearing",
+  "plate": "plate.jpg",
+  "thumbnail": "thumb.jpg",
+  "overscan": 1.12,
+  "layers": [
+    {
+      "kind": "snow",
+      "density": 0.6,
+      "wind": 0.1,
+      "depths": [
+        0.0,
+        0.18
+      ],
+      "top": -0.02,
+      "bottom": 0.85,
+      "mask": "mask_snow_far.png"
+    },
+    {
+      "kind": "snow",
+      "density": 0.6,
+      "wind": 0.1,
+      "depths": [
+        0.5
+      ],
+      "top": -0.05,
+      "bottom": 1.05,
+      "parallax": 0.12
+    },
+    {
+      "kind": "snow",
+      "density": 0.28,
+      "wind": 0.1,
+      "depths": [
+        1.0
+      ],
+      "top": -0.08,
+      "bottom": 1.1,
+      "parallax": 0.3
+    }
+  ],
+  "audio": {
+    "music": [
+      "christmas"
+    ],
+    "ambience": []
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "tune": "Angels We Have Heard on High (Gloria)",
+  "slug": "angels-we-have-heard-on-high",
+  "source_title": "Carols Old and Carols New: for use at Christmas and other seasons of the Christian year",
+  "source_editor_or_publisher": "Charles L. Hutchins (Boston: Parish Choir)",
+  "source_year": 1916,
+  "source_number_or_page": "Carol 181, printed p. 157 (hymnary scan page 159)",
+  "source_is_hymnal": false,
+  "scan_url": "https://hymnary.org/page/fetch/COCN1916/159/high",
+  "transcription": "self-transcribed from scan",
+  "transcription_license": "Public domain: melody-only transcription made by us directly from a pre-1926 printed scan (underlying tune and printed edition both public domain); our transcription is dedicated to the public domain.",
+  "license_evidence_url": "https://hymnary.org/hymn/COCN1916/page/159",
+  "notes": "Cross-checked against Open Hymnal Project score (openhymnal.org, OpenHymnal2026.11.abc; file header and entry state 'copyright: public domain'); OH cites this same book (Carol 181) plus Lutheran Worship 1982; OH repeats the Gloria refrain, but the 1916 print gives it once, which we follow. 4/4, F major. Not found with a scan in a pre-1926 general hymnal on hymnary, so a carol book is used.",
+  "confidence": "high"
+}

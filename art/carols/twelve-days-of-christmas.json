@@ -1,0 +1,15 @@
+{
+  "tune": "The Twelve Days of Christmas",
+  "slug": "twelve-days-of-christmas",
+  "source_title": "The Twelve Days of Christmas: Traditional Song, arranged by Frederic Austin",
+  "source_editor_or_publisher": "Frederic Austin (arr.); London: Novello & Co. (plate 13056)",
+  "source_year": 1909,
+  "source_number_or_page": "Voice part, p. 2 (verse 1) and p. 4 (verse 5 'Five Gold Rings' to 'Partridge in a Pear Tree')",
+  "source_is_hymnal": false,
+  "scan_url": "https://archive.org/details/twelvedaysofchri00aust/page/n5/mode/1up",
+  "transcription": "self-transcribed from scan",
+  "transcription_license": "Public domain",
+  "license_evidence_url": "https://archive.org/details/twelvedaysofchri00aust",
+  "notes": "First edition (copyright 1909, Novello), the arrangement that set the familiar tune. Voice line only, key F major, 4/4 as printed. Included: the pickup 'On the' and verse 1 ('First day ... Partridge in a Pear Tree'), then verse 5: 'Fifth day ... true love sent to me', the 'Five Gold Rings' melisma (c half, d eighth, B-natural dotted quarter, then c whole note), the two 3/4 bars printed for 'Four Calling Birds, Three French Hens' (an inline [M:3/4]), back to 4/4 for 'Two Turtle Doves and a Partridge in a Pear Tree'. Verses 2-4 and 6-12 are left out. The two 3/4 bars are flagged by --check-file because it measures every bar against the header 4/4, but they match the print.",
+  "confidence": "high"
+}

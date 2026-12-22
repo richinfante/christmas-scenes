@@ -1,0 +1,614 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0EE5AE55E05898D2C1C63EB3 /* FireShader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FBAB57BCEBDFA0A14594332 /* FireShader.swift */; };
+		1541E9ED48AF389E2A29FD3E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CED6422624B53863D624F539 /* Assets.xcassets */; };
+		19BCFD7BA03878FC49928499 /* VibeAudio.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 672B75ED5C4519F5EA6642FF /* VibeAudio.framework */; };
+		1FB04977E9FFAB07D842A83D /* Particles.swift in Sources */ = {isa = PBXBuildFile; fileRef = E55A68C380D540FA3A2BC6CB /* Particles.swift */; };
+		343FF641B1C714969900B4F4 /* AmbientScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3CC5AA8794FCBCFEAFC30AF /* AmbientScene.swift */; };
+		3B04970E66ECB52D29C7C41A /* Carols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587049FAD1E20EA48E928CFA /* Carols.swift */; };
+		4207010B0CD5B1374EF9C040 /* AudioDirector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40F1E4A537C66A7A8F02AF7D /* AudioDirector.swift */; };
+		5E58CB38DFD8278C408E747F /* VibeSelectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84FB48E89415305D305FA55E /* VibeSelectView.swift */; };
+		602F1CF9B218806201262915 /* Textures.swift in Sources */ = {isa = PBXBuildFile; fileRef = A849365E18367F5B2A9C08B6 /* Textures.swift */; };
+		77EF2B76EE2981F9F984B826 /* AmbientSceneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAAF6CAD2453895B983601DA /* AmbientSceneView.swift */; };
+		8C7DACD040EF3A8FFACA3A35 /* VibeAudio.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 672B75ED5C4519F5EA6642FF /* VibeAudio.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		9BE8FDEDC2D14892454EC6E3 /* Catalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56DC4891602406D740E98A2F /* Catalog.swift */; };
+		B2FFE16451B8F65061D25B57 /* SnapshotRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DC4B41160D2D9CF9F57882E /* SnapshotRenderer.swift */; };
+		B54B1CB681700E29E6DA1CD7 /* TheVibeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0B51C45BDCCCC309688819 /* TheVibeApp.swift */; };
+		BBC48D9571284A0885BBFDE1 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AA4A7557F56835147E30A61 /* SettingsView.swift */; };
+		C538811D20615D8F2F6CA398 /* ABC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B32C3DA3E03D2D25D4A92C8 /* ABC.swift */; };
+		CC6BA04FE1AAAC7A5590A8F9 /* Scenes in Resources */ = {isa = PBXBuildFile; fileRef = DC4404E434BF8081FCC82839 /* Scenes */; };
+		E16F8FDF13C715C66A508FE4 /* AppleMusic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08C7C928FE9C9EA7FCFC5426 /* AppleMusic.swift */; };
+		E350A4AAB567D90F415A2A89 /* VibePlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48632E12AE1C1D6B8B56B40D /* VibePlayerView.swift */; };
+		E65EB62D448571EA01996944 /* vibes.json in Resources */ = {isa = PBXBuildFile; fileRef = 2B42D5B48B9BB37B22DBCD97 /* vibes.json */; };
+		FF9AF9027412A67DFD7A6F36 /* Synth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E0BE82D6C6D8DD8E4CA3C88 /* Synth.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F696D41B8AC9C3251F3DD1AE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F76751B9949C85F51A1C85B5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 26740030BFB65FCFD08162FA;
+			remoteInfo = VibeAudio;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		88A9D2BE1BC006A8749CEABE /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				8C7DACD040EF3A8FFACA3A35 /* VibeAudio.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		08C7C928FE9C9EA7FCFC5426 /* AppleMusic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleMusic.swift; sourceTree = "<group>"; };
+		1FBAB57BCEBDFA0A14594332 /* FireShader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FireShader.swift; sourceTree = "<group>"; };
+		2B42D5B48B9BB37B22DBCD97 /* vibes.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = vibes.json; sourceTree = "<group>"; };
+		2EB06493877C38097CF2860C /* TheVibe.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TheVibe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2F0B51C45BDCCCC309688819 /* TheVibeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TheVibeApp.swift; sourceTree = "<group>"; };
+		3B32C3DA3E03D2D25D4A92C8 /* ABC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ABC.swift; sourceTree = "<group>"; };
+		40F1E4A537C66A7A8F02AF7D /* AudioDirector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioDirector.swift; sourceTree = "<group>"; };
+		48632E12AE1C1D6B8B56B40D /* VibePlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VibePlayerView.swift; sourceTree = "<group>"; };
+		56DC4891602406D740E98A2F /* Catalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Catalog.swift; sourceTree = "<group>"; };
+		587049FAD1E20EA48E928CFA /* Carols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Carols.swift; sourceTree = "<group>"; };
+		672B75ED5C4519F5EA6642FF /* VibeAudio.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = VibeAudio.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E0BE82D6C6D8DD8E4CA3C88 /* Synth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Synth.swift; sourceTree = "<group>"; };
+		84FB48E89415305D305FA55E /* VibeSelectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VibeSelectView.swift; sourceTree = "<group>"; };
+		8AA4A7557F56835147E30A61 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		8DC4B41160D2D9CF9F57882E /* SnapshotRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnapshotRenderer.swift; sourceTree = "<group>"; };
+		A849365E18367F5B2A9C08B6 /* Textures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Textures.swift; sourceTree = "<group>"; };
+		CED6422624B53863D624F539 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D3CC5AA8794FCBCFEAFC30AF /* AmbientScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmbientScene.swift; sourceTree = "<group>"; };
+		DAAF6CAD2453895B983601DA /* AmbientSceneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmbientSceneView.swift; sourceTree = "<group>"; };
+		DC4404E434BF8081FCC82839 /* Scenes */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Scenes; path = TheVibe/Resources/Scenes; sourceTree = SOURCE_ROOT; };
+		E55A68C380D540FA3A2BC6CB /* Particles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Particles.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A9D5FA548753F6064BB56149 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				19BCFD7BA03878FC49928499 /* VibeAudio.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		175839717C4B134939145966 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				DC4404E434BF8081FCC82839 /* Scenes */,
+				2B42D5B48B9BB37B22DBCD97 /* vibes.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		25ABC7C0800469F502449743 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				56DC4891602406D740E98A2F /* Catalog.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		2E2D3AEF8BE06DEDDFF56DBC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2EB06493877C38097CF2860C /* TheVibe.app */,
+				672B75ED5C4519F5EA6642FF /* VibeAudio.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		646C538D465E7452B99860B7 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				08C7C928FE9C9EA7FCFC5426 /* AppleMusic.swift */,
+				40F1E4A537C66A7A8F02AF7D /* AudioDirector.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		6562F7223FD3B5CF944F17A0 /* VibeAudio */ = {
+			isa = PBXGroup;
+			children = (
+				3B32C3DA3E03D2D25D4A92C8 /* ABC.swift */,
+				587049FAD1E20EA48E928CFA /* Carols.swift */,
+				6E0BE82D6C6D8DD8E4CA3C88 /* Synth.swift */,
+			);
+			path = VibeAudio;
+			sourceTree = "<group>";
+		};
+		6809C3F15F97960910F4CB66 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				8AA4A7557F56835147E30A61 /* SettingsView.swift */,
+				48632E12AE1C1D6B8B56B40D /* VibePlayerView.swift */,
+				84FB48E89415305D305FA55E /* VibeSelectView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		9CA8BEFF9F5463D5DDAA7FBB /* Rendering */ = {
+			isa = PBXGroup;
+			children = (
+				D3CC5AA8794FCBCFEAFC30AF /* AmbientScene.swift */,
+				DAAF6CAD2453895B983601DA /* AmbientSceneView.swift */,
+				1FBAB57BCEBDFA0A14594332 /* FireShader.swift */,
+				E55A68C380D540FA3A2BC6CB /* Particles.swift */,
+				A849365E18367F5B2A9C08B6 /* Textures.swift */,
+			);
+			path = Rendering;
+			sourceTree = "<group>";
+		};
+		D55B0CB0E737F0E83B7FDA62 /* TheVibe */ = {
+			isa = PBXGroup;
+			children = (
+				CED6422624B53863D624F539 /* Assets.xcassets */,
+				EF2EAC5EA7085ECC38FB2CB7 /* App */,
+				646C538D465E7452B99860B7 /* Audio */,
+				DFC8E8DBD1D0105807C265AF /* Debug */,
+				25ABC7C0800469F502449743 /* Model */,
+				9CA8BEFF9F5463D5DDAA7FBB /* Rendering */,
+				175839717C4B134939145966 /* Resources */,
+				6809C3F15F97960910F4CB66 /* Views */,
+			);
+			path = TheVibe;
+			sourceTree = "<group>";
+		};
+		DFC8E8DBD1D0105807C265AF /* Debug */ = {
+			isa = PBXGroup;
+			children = (
+				8DC4B41160D2D9CF9F57882E /* SnapshotRenderer.swift */,
+			);
+			path = Debug;
+			sourceTree = "<group>";
+		};
+		ECE4498C58028D23A187E3E4 = {
+			isa = PBXGroup;
+			children = (
+				D55B0CB0E737F0E83B7FDA62 /* TheVibe */,
+				6562F7223FD3B5CF944F17A0 /* VibeAudio */,
+				2E2D3AEF8BE06DEDDFF56DBC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EF2EAC5EA7085ECC38FB2CB7 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				2F0B51C45BDCCCC309688819 /* TheVibeApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		26740030BFB65FCFD08162FA /* VibeAudio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 714AAB9ED419A9D4C913F235 /* Build configuration list for PBXNativeTarget "VibeAudio" */;
+			buildPhases = (
+				F871B7DF7478141EC681FBC9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VibeAudio;
+			packageProductDependencies = (
+			);
+			productName = VibeAudio;
+			productReference = 672B75ED5C4519F5EA6642FF /* VibeAudio.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		7837F1A61F739D2D4A08F831 /* TheVibe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B82466671F138D07CEDAB2C6 /* Build configuration list for PBXNativeTarget "TheVibe" */;
+			buildPhases = (
+				688507571E3BAE30BDB4028B /* Sources */,
+				F57874C0E5C6475FDCB06FE8 /* Resources */,
+				A9D5FA548753F6064BB56149 /* Frameworks */,
+				88A9D2BE1BC006A8749CEABE /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E6D03B1620BCD0C4B823ACDB /* PBXTargetDependency */,
+			);
+			name = TheVibe;
+			packageProductDependencies = (
+			);
+			productName = TheVibe;
+			productReference = 2EB06493877C38097CF2860C /* TheVibe.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F76751B9949C85F51A1C85B5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					26740030BFB65FCFD08162FA = {
+						DevelopmentTeam = 7A264T7MNQ;
+					};
+					7837F1A61F739D2D4A08F831 = {
+						DevelopmentTeam = 7A264T7MNQ;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 1996CA940696ADBDD4C3D258 /* Build configuration list for PBXProject "TheVibe" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = ECE4498C58028D23A187E3E4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2E2D3AEF8BE06DEDDFF56DBC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				26740030BFB65FCFD08162FA /* VibeAudio */,
+				7837F1A61F739D2D4A08F831 /* TheVibe */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F57874C0E5C6475FDCB06FE8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1541E9ED48AF389E2A29FD3E /* Assets.xcassets in Resources */,
+				CC6BA04FE1AAAC7A5590A8F9 /* Scenes in Resources */,
+				E65EB62D448571EA01996944 /* vibes.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		688507571E3BAE30BDB4028B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				343FF641B1C714969900B4F4 /* AmbientScene.swift in Sources */,
+				77EF2B76EE2981F9F984B826 /* AmbientSceneView.swift in Sources */,
+				E16F8FDF13C715C66A508FE4 /* AppleMusic.swift in Sources */,
+				4207010B0CD5B1374EF9C040 /* AudioDirector.swift in Sources */,
+				9BE8FDEDC2D14892454EC6E3 /* Catalog.swift in Sources */,
+				0EE5AE55E05898D2C1C63EB3 /* FireShader.swift in Sources */,
+				1FB04977E9FFAB07D842A83D /* Particles.swift in Sources */,
+				BBC48D9571284A0885BBFDE1 /* SettingsView.swift in Sources */,
+				B2FFE16451B8F65061D25B57 /* SnapshotRenderer.swift in Sources */,
+				602F1CF9B218806201262915 /* Textures.swift in Sources */,
+				B54B1CB681700E29E6DA1CD7 /* TheVibeApp.swift in Sources */,
+				E350A4AAB567D90F415A2A89 /* VibePlayerView.swift in Sources */,
+				5E58CB38DFD8278C408E747F /* VibeSelectView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F871B7DF7478141EC681FBC9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C538811D20615D8F2F6CA398 /* ABC.swift in Sources */,
+				3B04970E66ECB52D29C7C41A /* Carols.swift in Sources */,
+				FF9AF9027412A67DFD7A6F36 /* Synth.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E6D03B1620BCD0C4B823ACDB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 26740030BFB65FCFD08162FA /* VibeAudio */;
+			targetProxy = F696D41B8AC9C3251F3DD1AE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		190C04CCBC3DDF9C8A789F0A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.infantetech.christmasvibes.audio;
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator appletvos appletvsimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2,3";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		3DFE4AE167224B2B6BEABABE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.infantetech.christmasvibes.audio;
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator appletvos appletvsimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2,3";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		6725F0746D951E6D74B1B3E9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"ASSETCATALOG_COMPILER_APPICON_NAME[sdk=appletvos*]" = "App Icon & Top Shelf Image";
+				"ASSETCATALOG_COMPILER_APPICON_NAME[sdk=appletvsimulator*]" = "App Icon & Top Shelf Image";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Christmas Scenes";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_NSAppleMusicUsageDescription = "Play an Apple Music playlist alongside the scenes.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.infantetech.christmasvibes;
+				PRODUCT_NAME = "Christmas Scenes";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator appletvos appletvsimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = "1,2,3";
+			};
+			name = Release;
+		};
+		C032EF3F0A39FD4A9F4BA92E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"ASSETCATALOG_COMPILER_APPICON_NAME[sdk=appletvos*]" = "App Icon & Top Shelf Image";
+				"ASSETCATALOG_COMPILER_APPICON_NAME[sdk=appletvsimulator*]" = "App Icon & Top Shelf Image";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Christmas Scenes";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_NSAppleMusicUsageDescription = "Play an Apple Music playlist alongside the scenes.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.infantetech.christmasvibes;
+				PRODUCT_NAME = "Christmas Scenes";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator appletvos appletvsimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = "1,2,3";
+			};
+			name = Debug;
+		};
+		EA6194289D7DC6A3590FC3B0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 7A264T7MNQ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TVOS_DEPLOYMENT_TARGET = 18.0;
+			};
+			name = Debug;
+		};
+		F3115B46D3E4EDC176D18B07 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 7A264T7MNQ;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TVOS_DEPLOYMENT_TARGET = 18.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1996CA940696ADBDD4C3D258 /* Build configuration list for PBXProject "TheVibe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA6194289D7DC6A3590FC3B0 /* Debug */,
+				F3115B46D3E4EDC176D18B07 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		714AAB9ED419A9D4C913F235 /* Build configuration list for PBXNativeTarget "VibeAudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3DFE4AE167224B2B6BEABABE /* Debug */,
+				190C04CCBC3DDF9C8A789F0A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B82466671F138D07CEDAB2C6 /* Build configuration list for PBXNativeTarget "TheVibe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C032EF3F0A39FD4A9F4BA92E /* Debug */,
+				6725F0746D951E6D74B1B3E9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F76751B9949C85F51A1C85B5 /* Project object */;
+}

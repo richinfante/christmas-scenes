@@ -1,0 +1,15 @@
+{
+  "tune": "O Christmas Tree (O Tannenbaum)",
+  "slug": "o-christmas-tree",
+  "source_title": "Deutsches Liederbuch fuer amerikanische Studenten",
+  "source_editor_or_publisher": "Germanistische Gesellschaft, University of Wisconsin; Boston: D. C. Heath & Co.",
+  "source_year": 1906,
+  "source_number_or_page": "'O Tannenbaum' (Volksweise), p. 32",
+  "source_is_hymnal": false,
+  "scan_url": "https://archive.org/details/deutscheslieder00wiscgoog/page/n44/mode/1up",
+  "transcription": "self-transcribed from scan",
+  "transcription_license": "Public domain: melody-only transcription made directly from a pre-1926 printed edition; the underlying melody is public domain and no copyrightable editorial content is reproduced.",
+  "license_evidence_url": "https://archive.org/details/deutscheslieder00wiscgoog",
+  "notes": "Anschuetz text, folk melody. G major, 3/4, eighth-note pickup on D; dotted-eighth/sixteenth 'Tan-nen-' rhythm as printed. Transcribed the whole printed form (A A B A), top voice. The 'eighth rest + pickup D' at each phrase join is written inside the same bar so that bars total 3/4. archive.org marks the item NOT_IN_COPYRIGHT.",
+  "confidence": "high"
+}

@@ -1,0 +1,15 @@
+{
+  "tune": "Good King Wenceslas",
+  "slug": "good-king-wenceslas",
+  "source_title": "Carols Old and Carols New",
+  "source_editor_or_publisher": "Charles L. Hutchins, ed.; Boston: The Parish Choir",
+  "source_year": 1916,
+  "source_number_or_page": "Carol 415, p. 345",
+  "source_is_hymnal": false,
+  "scan_url": "https://archive.org/details/carolsoldcarolsn00hutc/page/n374/mode/1up",
+  "transcription": "self-transcribed from scan",
+  "transcription_license": "Public domain: melody-only transcription made directly from a pre-1926 printed edition; the underlying melody is public domain and no copyrightable editorial content is reproduced.",
+  "license_evidence_url": "https://archive.org/details/carolsoldcarolsn00hutc",
+  "notes": "Tune TEMPUS ADEST FLORIDUM (Piae Cantiones, 1582). A major, 4/4, treble line. The final 'el' is printed as a half note (A2). This is a church carol book, not a hymnal proper. Cross-checked against the Open Hymnal Project ABC (https://openhymnal.org/Abc/Good_King_Wenceslas-Tempus_Adest_Floridum.abc, 'copyright: public domain', stated source: this book, carol 415). The pitches agree; OH has a whole note at the end and the scan has a half.",
+  "confidence": "high"
+}

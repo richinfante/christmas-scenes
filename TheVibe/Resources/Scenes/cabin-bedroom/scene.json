@@ -1,0 +1,49 @@
+{
+  "id": "cabin-bedroom",
+  "title": "Bedroom Window",
+  "subtitle": "Snow over the ridge, a candle on the sill",
+  "plate": "plate.jpg",
+  "thumbnail": "thumb.jpg",
+  "overscan": 1.12,
+  "layers": [
+    {
+      "kind": "lightFlicker",
+      "map": "light_fire.png",
+      "color": [
+        1.0,
+        0.55,
+        0.25
+      ],
+      "intensity": 0.18
+    },
+    {
+      "kind": "snow",
+      "mask": "mask_window.png",
+      "density": 1.0,
+      "wind": 0.2,
+      "scale": 0.75,
+      "top": -0.03,
+      "bottom": 0.72
+    },
+    {
+      "kind": "candles",
+      "intensity": 0.45,
+      "points": [
+        [
+          0.10947,
+          0.59557
+        ],
+        [
+          0.12655,
+          0.58934
+        ]
+      ]
+    }
+  ],
+  "audio": {
+    "music": [
+      "christmas"
+    ],
+    "ambience": []
+  }
+}

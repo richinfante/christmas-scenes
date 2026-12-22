@@ -1,0 +1,15 @@
+{
+  "tune": "In the Bleak Midwinter (Cranham)",
+  "slug": "in-the-bleak-midwinter",
+  "source_title": "The English Hymnal with Tunes",
+  "source_editor_or_publisher": "Ralph Vaughan Williams (music ed.); London: Oxford University Press",
+  "source_year": 1906,
+  "source_number_or_page": "No. 25 'Cranham' (G. Holst), p. 44",
+  "source_is_hymnal": true,
+  "scan_url": "https://archive.org/details/theenglishhymnal00milfuoft/page/n75/mode/1up",
+  "transcription": "self-transcribed from scan",
+  "transcription_license": "Public domain: melody-only transcription made directly from a pre-1926 printed edition; the underlying melody is public domain and no copyrightable editorial content is reproduced.",
+  "license_evidence_url": "https://archive.org/details/theenglishhymnal00milfuoft",
+  "notes": "F major, 4/4, crotchet=100, no pickup; verse 1 as printed, with quarter rests at the phrase ends. I did not use the Open Hymnal ABC because it is marked 'alt.' and re-rhythmed (ties, pickup). Holst died in 1934, so the tune has been PD in life+70 countries since 2005, and in the US it is PD because it was published in 1906.",
+  "confidence": "high"
+}

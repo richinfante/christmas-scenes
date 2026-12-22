@@ -1,0 +1,15 @@
+{
+  "tune": "O Come, O Come, Emmanuel (Veni Emmanuel)",
+  "slug": "o-come-o-come-emmanuel",
+  "source_title": "The English Hymnal, with tunes",
+  "source_editor_or_publisher": "Ed. Percy Dearmer & Ralph Vaughan Williams; London: Oxford University Press",
+  "source_year": 1906,
+  "source_number_or_page": "Hymn 8 (tune VENI EMMANUEL, adapted by T. Helmore), p. 12",
+  "source_is_hymnal": true,
+  "scan_url": "https://archive.org/details/theenglishhymnal00milfuoft/page/n43/mode/1up",
+  "transcription": "self-transcribed from scan",
+  "transcription_license": "Public domain",
+  "license_evidence_url": "https://archive.org/details/theenglishhymnal00milfuoft",
+  "notes": "Top (melody) line of the unison tune, one stanza plus refrain, key E minor as printed. The 1906 print is in free rhythm with dotted bar lines and minim = 80; rebarred in 4/2 (L:1/2) with all note values unchanged (minims, dotted semibreves at line ends, minim rest in the refrain). Line 3 ('drear is gone') is printed G-E-F#-E-D under a slur, which differs slightly from some later hymnals.",
+  "confidence": "high"
+}

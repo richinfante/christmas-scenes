@@ -1,0 +1,15 @@
+{
+  "tune": "Away in a Manger",
+  "slug": "away-in-a-manger",
+  "source_title": "Hymnal for American Youth",
+  "source_editor_or_publisher": "H. Augustine Smith, ed.; New York: The Century Co.",
+  "source_year": 1919,
+  "source_number_or_page": "No. 84, pp. 70-71",
+  "source_is_hymnal": true,
+  "scan_url": "https://archive.org/details/hymnalforamerica00smit/page/n97/mode/1up",
+  "transcription": "self-transcribed from scan",
+  "transcription_license": "Public domain: melody-only transcription made directly from a pre-1926 printed edition; the underlying melody is public domain and no copyrightable editorial content is reproduced.",
+  "license_evidence_url": "https://archive.org/details/hymnalforamerica00smit",
+  "notes": "Tune AWAY IN A MANGER (the 'Mueller' tune, J. R. Murray 1887; misattributed to Luther in this hymnal). F major, 3/4, pickup on C (dominant). Soprano line transcribed from leaves n97-n98. Cross-checked note-for-note against the Open Hymnal Project ABC (https://openhymnal.org/Abc/Away_In_A_Manger-Mueller.abc, marked 'copyright: public domain', whose stated source is this same hymnal, Hymn 84); they agree. The scan page header shows 'Music used by permission of Novello' only for hymn 85, not 84.",
+  "confidence": "high"
+}

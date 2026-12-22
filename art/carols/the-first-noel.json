@@ -1,0 +1,15 @@
+{
+  "tune": "The First Noel",
+  "slug": "the-first-noel",
+  "source_title": "The Hymnal: as authorized and approved by the General Convention of the Protestant Episcopal Church in the U.S.A. in the year of our Lord 1916",
+  "source_editor_or_publisher": "Church Pension Fund (Episcopal Church)",
+  "source_year": 1916,
+  "source_number_or_page": "No. 551 (THE FIRST NOWELL), printed pp. 704-705 (hymnary scan pages 779-780)",
+  "source_is_hymnal": true,
+  "scan_url": "https://hymnary.org/page/fetch/EH1916/779/high ; https://hymnary.org/page/fetch/EH1916/780/high",
+  "transcription": "self-transcribed from scan",
+  "transcription_license": "Public domain: melody-only transcription made by us directly from a pre-1926 printed scan (underlying tune and printed edition both public domain); our transcription is dedicated to the public domain.",
+  "license_evidence_url": "https://hymnary.org/hymn/EH1916/page/779",
+  "notes": "Cross-checked against Open Hymnal Project score (openhymnal.org, OpenHymnal2026.11.abc; file header and entry state 'copyright: public domain'); OH's source is The Methodist Sunday School Hymnal 1911 no. 66; pitches/rhythms agree with the 1916 scan. 3/4, D major. Stanza (with its repeated half) + 'Nowell' refrain; Amen omitted.",
+  "confidence": "high"
+}

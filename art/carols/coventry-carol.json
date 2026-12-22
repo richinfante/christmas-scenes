@@ -1,0 +1,15 @@
+{
+  "tune": "Coventry Carol",
+  "slug": "coventry-carol",
+  "source_title": "The English Carol Book, Second Series",
+  "source_editor_or_publisher": "Martin Shaw (music) & Percy Dearmer (words), eds.; London: A. R. Mowbray & Co.; Milwaukee: Morehouse",
+  "source_year": 1923,
+  "source_number_or_page": "No. 38 'Coventry Carol' ('Tune 1591'), p. 83",
+  "source_is_hymnal": false,
+  "scan_url": "https://archive.org/details/englishcarolbook00dear/page/n18/mode/1up",
+  "transcription": "self-transcribed from scan",
+  "transcription_license": "Public domain: melody-only transcription made directly from a pre-1926 printed edition; the underlying melody is public domain and no copyrightable editorial content is reproduced. Only the 1591 melody (top voice) is taken, not Shaw's harmony.",
+  "license_evidence_url": "https://archive.org/details/englishcarolbook00dear",
+  "notes": "G minor (2 flats), 3/2. ABC is the refrain then verse 1, both as printed. Both end on a printed B natural (major-third top voice, the 1591 Sharp form), not on G. The verse-3 cue-size variant notes are omitted. I found no pre-1926 hymnal containing it; this is a carol book whose imprint is 1923 (the second series first appeared c.1919). Not cross-checked against a second edition; an alternative earlier source is Thomas Sharp, Dissertation on the Pageants... at Coventry (1825), archive.org dissertationonpa00sharuoft.",
+  "confidence": "medium"
+}

@@ -1,0 +1,15 @@
+{
+  "tune": "O Come, All Ye Faithful (Adeste Fideles)",
+  "slug": "o-come-all-ye-faithful",
+  "source_title": "The English Hymnal with Tunes",
+  "source_editor_or_publisher": "Oxford University Press (music ed. R. Vaughan Williams)",
+  "source_year": 1906,
+  "source_number_or_page": "No. 28 'Adeste Fideles', printed p. 49",
+  "source_is_hymnal": true,
+  "scan_url": "https://hymnary.org/page/fetch/EH1906/49/high",
+  "transcription": "self-transcribed from scan",
+  "transcription_license": "Public domain. Source edition published before 1926 (PD in the US); melody-only transcription is a faithful mechanical reproduction with no new authorship, released as public domain (CC0 intent).",
+  "license_evidence_url": "https://hymnary.org/page/fetch/EH1906/49/high",
+  "notes": "G major. Source prints no time signature; barring is regular 4/4 except the double bar after 'King of angels' (F2 D || G), joined here into one 4/4 bar. Bracketed optional pickups included. Open Hymnal's file claims Episcopal Hymnal 1916 No. 72 'alt.', but that hymnal prints the Cantus Diversi 1751 version in A, 4/2, so EH1906 was used instead; notes agree with OH except 'Born the King of angels' cadence F2 D (OH F3/2 E/ D).",
+  "confidence": "high"
+}

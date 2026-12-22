@@ -1,0 +1,15 @@
+{
+  "tune": "We Three Kings (Three Kings of Orient, Hopkins)",
+  "slug": "we-three-kings",
+  "source_title": "The Hymnal: as authorized and approved by the General Convention of the Protestant Episcopal Church in the U.S.A. in the year of our Lord 1916",
+  "source_editor_or_publisher": "Church Pension Fund (Episcopal Church)",
+  "source_year": 1916,
+  "source_number_or_page": "No. 554 (THREE KINGS OF ORIENT), printed pp. 708-709 (hymnary scan pages 783-784)",
+  "source_is_hymnal": true,
+  "scan_url": "https://hymnary.org/page/fetch/EH1916/783/high ; https://hymnary.org/page/fetch/EH1916/784/high",
+  "transcription": "self-transcribed from scan",
+  "transcription_license": "Public domain: melody-only transcription made by us directly from a pre-1926 printed scan (underlying tune and printed edition both public domain); our transcription is dedicated to the public domain.",
+  "license_evidence_url": "https://hymnary.org/hymn/EH1916/page/783",
+  "notes": "Not in the Open Hymnal; transcribed solely from scan. Stanza = Gaspard (top) part, E minor 3/8; refrain 'O star of wonder' switches to G major ([K:G]). Interlude and Amen omitted. Each refrain pitch checked on 2x zoom.",
+  "confidence": "high"
+}

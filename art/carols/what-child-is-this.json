@@ -1,0 +1,15 @@
+{
+  "tune": "What Child Is This (Greensleeves)",
+  "slug": "what-child-is-this",
+  "source_title": "The Methodist Sunday School Hymnal",
+  "source_editor_or_publisher": "Eaton & Mains / Jennings & Graham (Methodist Episcopal Church)",
+  "source_year": 1911,
+  "source_number_or_page": "No. 67 'What Child is This' (Old English), printed p. 65",
+  "source_is_hymnal": true,
+  "scan_url": "https://hymnary.org/page/fetch/MSSH1911/78/high",
+  "transcription": "self-transcribed from scan",
+  "transcription_license": "Public domain. Source edition published before 1926 (PD in the US); melody-only transcription is a faithful mechanical reproduction with no new authorship, released as public domain (CC0 intent).",
+  "license_evidence_url": "https://hymnary.org/page/fetch/MSSH1911/78/high",
+  "notes": "E minor (1 sharp), 6/8 as printed, verse + refrain. Agrees note-for-note with the Open Hymnal Project melody (PD; OH cites the 1871 Sunday School Hymnal and Service Book). Amen omitted.",
+  "confidence": "high"
+}
