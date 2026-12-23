@@ -361,5 +361,64 @@ public enum Carols {
         dddd | cc c2 | BBBB | d4 | GGGG | FF B2 | ABcd | c4 |
         dddd | cc c2 | BBBB | d4 | GGGG | FF B2 | cBcd | B4 |]
         """#),
+        Carol(name: "sugarPlumFairy", title: "Dance of the Sugar Plum Fairy", credit: SongCredit(title: "Dance of the Sugar Plum Fairy", source: "The Nutcracker Suite, Op. 71a (P. I. Tchaikovsky), arranged for piano solo: 'Dance of the Candy Fairy' (Danse de la Fee-Dragee), Stepan Esipoff (arr.), Carl Deis (ed.); New York: G. Schirmer, Schirmer's Library Vol. 1447 (plate 30537), 1922, No. 3 'Dance of the Candy Fairy', pp. 16-17 (bars 5-20)", scanURL: "https://archive.org/details/nutcrackersuiteo00tcha/page/n21/mode/1up", tuneName: "sugarPlumFairy"), secondsPerEighth: 0.4, abc: #"""
+        X:1
+        T:Dance of the Sugar Plum Fairy
+        S:P. I. Tchaikovsky, The Nutcracker Suite Op. 71a, "Dance of the Candy Fairy" (Danse de la Fee-Dragee), arranged for piano solo by Stepan Esipoff, ed. Carl Deis (New York: G. Schirmer, Library Vol. 1447, copyright 1922; plate 30537), pp. 16-17
+        Z:Melody self-transcribed from the page scan (archive.org nutcrackersuiteo00tcha, leaves n21-n22), bars 5-20: the theme from its entry after the 4-bar pizzicato introduction, its varied answer, the restatement, and the cadence on E. In bars 5-8 and 13-16 the print doubles the theme in the right hand (sixths in bars 5-7, thirds in bar 8); the lower voice is transcribed, because it is the line usually heard as the tune (B-G-B-A, F#-G-F-F-F, E-E-E-D#-D#-D#). Bars 9-12 and 17-20 are chordal, not doubled, so the top line is kept there. Omitted: the introduction, the 32nd-note upbeat run in bar 20 (replaced by rests) and everything after bar 20. Chord symbols are our reading of the printed accompaniment. Q is editorial (the print only says Andante ma non troppo). Public domain.
+        M:2/4
+        L:1/16
+        Q:1/4=80
+        K:Em
+        "Em" z2 b g "Am" b2 a2 | "F#7" f2 g2 "E7" =f f f2 | "F#7" e e e2 "B7" ^d d d2 | "Em" g e' "Am" a e' "Em" g2 z2 |
+        "C7" z2 g e "B7" g2 f2 | "Em" c'2 b2 "F#7" g' g' g'2 | "Bm" f' f' f'2 "F#7" e' e' e'2 | "B" ^d' f' "F#7" e' f' "B" ^d'2 z2 |
+        "Em" z2 b g "Am" b2 a2 | "F#7" f2 g2 "E7" =f f f2 | "F#7" e e e2 "B7" ^d d d2 | "Em" g e' "Am" a e' "Em" g2 z2 |
+        "F#7" z2 e ^c e2 "B7" ^d2 | "E7" z2 =d B d2 "A7" ^c2 | "D7" z2 =c A c2 "G" B2 | "B7" z4 "Em" e2 z2 |]
+        """#),
+        Carol(name: "hollyAndIvy", title: "The Holly and the Ivy", credit: SongCredit(title: "The Holly and the Ivy", source: "English Folk-Carols, with Pianoforte Accompaniment and an Introduction and Notes, Cecil J. Sharp, collector and arranger; London: Novello & Co., 1911, No. VII 'The Holly and the Ivy', pp. 17-18", scanURL: "https://archive.org/details/englishfolkcarol00shar/page/n34/mode/1up", tuneName: "hollyAndIvy"), secondsPerEighth: 0.34, abc: #"""
+        X:1
+        T:The Holly and the Ivy
+        S:English Folk-Carols, collected and arranged by Cecil J. Sharp (London: Novello, 1911), No. VII "The Holly and the Ivy" (sung by Mrs. Mary Clayton, Chipping Campden, Gloucestershire), pp. 17-18
+        Z:Melody (voice part) only, self-transcribed from the page scans (archive.org englishfolkcarol00shar, leaves n34-n35): verse 1 with the refrain "The rising of the sun", as printed. Sharp's pianoforte part and the instrumental intro/coda bars are omitted. Public domain.
+        M:3/4
+        L:1/4
+        Q:1/4=88
+        K:G
+        G | G/ G/ G e | d B3/2 G/ | G/ G/ G e | d2 (d/c/) |
+        B/ A/ G B/ B/ | E/ E/ D (G/B/) | B/ c/ B A | G2 z/ G/ |
+        G/ G/ G e | (d B) G/ G/ | G/ G/ G e | d2 (d/c/) |
+        B/ A/ G B | E/ E/ D G/ A/ | B/ c/ B A | G2 z |]
+        """#),
+        Carol(name: "faithOfOurFathers", title: "Faith of Our Fathers", credit: SongCredit(title: "Faith of Our Fathers", source: "Hymnal for American Youth, H. Augustine Smith, ed.; New York: The Century Co., 1919, No. 269, p. 227", scanURL: "https://archive.org/details/hymnalforamerica00smit/page/n254/mode/1up", tuneName: "faithOfOurFathers"), secondsPerEighth: 0.3, abc: #"""
+        X:1
+        T:Faith of Our Fathers
+        S:Hymnal for American Youth, ed. H. Augustine Smith (New York: Century Co., 1919), No. 269 "Faith of Our Fathers, Living Still" (ST. CATHERINE, L. M. with Refrain; Henry F. Hemy and J. G. Walton, 1874), p. 227
+        Z:Melody (soprano) only, verse 1 with refrain, self-transcribed from the 1919 page scan (archive.org hymnalforamerica00smit, leaf n254) and cross-checked against Hymns of the United Church (1916), No. 393 "St. Catherine", p. 346 (hymnary.org scan HUCD1916/346). Public domain.
+        M:3/4
+        L:1/4
+        Q:1/4=100
+        K:G
+        B A G | G F G | A E F | G3 | G F E | D2 G | G F G | A3 |
+        B A G | G F G | A E F | G3 | G F E | D2 B | A B A | G3 |
+        c c c | B2 B | A2 A | B3 | B A G | E2 G | A2 A | G3 |]
+        """#),
+        Carol(name: "carolOfTheBells", title: "Carol of the Bells (Shchedryk)", credit: SongCredit(title: "Carol of the Bells (Shchedryk)", source: "Muzychni tvory (Музичні твори), Zbirnyk 3, M. Leontovych; Kyiv: Knyhospilka (Книгоспілка), printed by Trest 'Kyiv-Druk', 7th printing house, 1924, No. 25 'Shchedryk' (Щедрик), pp. 28-29 (bars 1-33)", scanURL: "https://viewer.rsl.ru/rsl01004467463?page=28", tuneName: "carolOfTheBells"), secondsPerEighth: 0.28, abc: #"""
+        X:1
+        T:Carol of the Bells (Shchedryk)
+        S:M. Leontovych, Muzychni tvory, Zbirnyk 3 (Kyiv: Knyhospilka, 1924; printed by Trest "Kyiv-Druk"), No. 25 "Shchedryk", pp. 28-29 (Russian State Library copy, rsl01004467463)
+        Z:Soprano line only, self-transcribed from the 1924 page scan: bars 1-32 as printed (bar 1 is the solo opening before the repeat sign), then the first-ending bar (bar 33); repeat not written out. Chord symbols are our reduction of the printed alto, tenor and bass. No lyrics. Public domain.
+        M:3/4
+        L:1/8
+        Q:1/4=120
+        K:Gm
+        "Gm" B2 A B G2 | "Gm" B2 A B G2 | "Gm" B2 A B G2 | "Gm" B2 A B G2 |
+        "Gm" B2 A B G2 | "Gm7" B2 A B G2 | "Eb" B2 A B G2 | "Gm" B2 A B G2 |
+        "Eb" B2 A B G2 | "Bb" B2 A B G2 | "Cm7" B2 A B G2 | "Gm" B2 A B G2 |
+        "Cm7" B2 A B G2 | "Gm" B2 A B G2 | "Cm7" B2 A B G2 | "Cm7" B2 A B G2 |
+        "Gm" d2 c d B2 | "C7" d2 c d B2 | "Gm" d2 c d B2 | "Gm" d2 c d B2 |
+        "Gm" g2 g g f e | "Gm" d2 d d c B | "Cm7" c2 c c d c | "Gm" G2 G G G2 |
+        "Gm" D =E ^F G A B | "D7" c d c2 B2 | "Gm" D =E ^F G A B | "D7" c d c2 B2 |
+        "Gm7" B2 A B G2 | "Cm7" B2 A B G2 | "Gm7" B2 A B G2 | "Cm7" B2 A B G2 | "Gm" B2 A B G2 |]
+        """#),
     ]
 }

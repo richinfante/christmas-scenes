@@ -1,0 +1,12 @@
+X:1
+T:Dance of the Sugar Plum Fairy
+S:P. I. Tchaikovsky, The Nutcracker Suite Op. 71a, "Dance of the Candy Fairy" (Danse de la Fee-Dragee), arranged for piano solo by Stepan Esipoff, ed. Carl Deis (New York: G. Schirmer, Library Vol. 1447, copyright 1922; plate 30537), pp. 16-17
+Z:Melody self-transcribed from the page scan (archive.org nutcrackersuiteo00tcha, leaves n21-n22), bars 5-20: the theme from its entry after the 4-bar pizzicato introduction, its varied answer, the restatement, and the cadence on E. In bars 5-8 and 13-16 the print doubles the theme in the right hand (sixths in bars 5-7, thirds in bar 8); the lower voice is transcribed, because it is the line usually heard as the tune (B-G-B-A, F#-G-F-F-F, E-E-E-D#-D#-D#). Bars 9-12 and 17-20 are chordal, not doubled, so the top line is kept there. Omitted: the introduction, the 32nd-note upbeat run in bar 20 (replaced by rests) and everything after bar 20. Chord symbols are our reading of the printed accompaniment. Q is editorial (the print only says Andante ma non troppo). Public domain.
+M:2/4
+L:1/16
+Q:1/4=80
+K:Em
+"Em" z2 b g "Am" b2 a2 | "F#7" f2 g2 "E7" =f f f2 | "F#7" e e e2 "B7" ^d d d2 | "Em" g e' "Am" a e' "Em" g2 z2 |
+"C7" z2 g e "B7" g2 f2 | "Em" c'2 b2 "F#7" g' g' g'2 | "Bm" f' f' f'2 "F#7" e' e' e'2 | "B" ^d' f' "F#7" e' f' "B" ^d'2 z2 |
+"Em" z2 b g "Am" b2 a2 | "F#7" f2 g2 "E7" =f f f2 | "F#7" e e e2 "B7" ^d d d2 | "Em" g e' "Am" a e' "Em" g2 z2 |
+"F#7" z2 e ^c e2 "B7" ^d2 | "E7" z2 =d B d2 "A7" ^c2 | "D7" z2 =c A c2 "G" B2 | "B7" z4 "Em" e2 z2 |]

@@ -40,16 +40,17 @@ enum SnapshotRenderer {
         exit(0)
     }
 
-    /// Frames of one scene in real time, for video: THEVIBE_RECORD=/some/dir
-    /// [THEVIBE_RECORD_SCENE=cabin-greatroom] [THEVIBE_RECORD_SECONDS=10]. Writes frame-NNNNN.png at
-    /// 1920x1080 plus frames.txt (an ffmpeg concat list with each frame's real duration), after a
-    /// few seconds' warm-up so the fire and snow are already going. Capture can't keep up with
-    /// 30 fps, so the scene runs at quarter speed and frames are timed in scene time.
+    /// Frames of one scene for video: THEVIBE_RECORD=/some/dir [THEVIBE_RECORD_SCENE=cabin-greatroom]
+    /// [THEVIBE_RECORD_SECONDS=10] [THEVIBE_RECORD_SPEED=0.25]. Writes frame-NNNNN.png at 1920x1080
+    /// plus frames.txt, an ffmpeg concat list giving each frame's duration in scene time. Capturing
+    /// a live SKView can't keep up with 30 fps, so the scene runs slowed (see AmbientScene.timeScale)
+    /// while frames are taken. (SKRenderer would allow exact stepping, but doesn't draw emitters.)
     static func recordIfRequested(catalog: Catalog) async {
         let env = ProcessInfo.processInfo.environment
         guard let dir = env["THEVIBE_RECORD"] else { return }
         let id = env["THEVIBE_RECORD_SCENE"] ?? "cabin-greatroom"
         let seconds = env["THEVIBE_RECORD_SECONDS"].flatMap(Double.init) ?? 10
+        let slow = env["THEVIBE_RECORD_SPEED"].flatMap(Double.init) ?? 0.25
         guard let scene = catalog.vibes.flatMap(\.scenes).first(where: { $0.id == id }) else { return }
         let out = URL(fileURLWithPath: dir)
         try? FileManager.default.createDirectory(at: out, withIntermediateDirectories: true)
@@ -62,10 +63,9 @@ enum SnapshotRenderer {
         for other in NSApp.windows where other !== window { other.orderOut(nil) }
 
         let ambient = AmbientScene(scene: scene, size: size)
-        view.presentScene(ambient)
-        try? await Task.sleep(for: .seconds(3))
-        let slow = 0.25
         ambient.timeScale = slow
+        view.presentScene(ambient)
+        try? await Task.sleep(for: .seconds(3 / slow))  // warm up: ~3 s of scene time
 
         let writer = DispatchQueue(label: "record", attributes: .concurrent)
         let group = DispatchGroup()
@@ -80,9 +80,10 @@ enum SnapshotRenderer {
                 group.enter()
                 writer.async { write(image, to: url); group.leave() }
             }
-            // Aim for 30 fps; slower frames just last longer in the concat list.
+            // Next frame 1/30 s of scene time on. Always yield a little: the scene only advances
+            // between captures.
             let next = start + .seconds(Double(stamps.count) / 30 / slow)
-            if next > .now { try? await Task.sleep(until: next, clock: .continuous) }
+            try? await Task.sleep(until: max(next, .now + .milliseconds(4)), clock: .continuous)
         }
         await withCheckedContinuation { c in group.notify(queue: .main) { c.resume() } }
         var list = ""

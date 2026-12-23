@@ -14,9 +14,31 @@ final class AmbientScene: SKScene {
     var kenBurnsEnabled = true
     private var lastTime: TimeInterval?
     private var elapsed: TimeInterval = 0
-    /// Slows the whole scene (animators, Ken Burns, particles, fire shader) for recording video
-    /// frame by frame faster than it can be captured in real time.
-    var timeScale: Double = 1 { didSet { speed = CGFloat(timeScale) } }
+    /// Slows the whole scene, for recording video faster than frames can be captured live. Set
+    /// it once, before presenting. Animators, Ken Burns and the fire shader follow the scene clock
+    /// and actions follow `speed`, but emitters always simulate in real time, so their own rates
+    /// are scaled instead and they're re-warmed at the new pace.
+    var timeScale: Double = 1 {
+        didSet {
+            let k = CGFloat(timeScale / oldValue)
+            speed = CGFloat(timeScale)
+            world.enumerateChildNodes(withName: "//*") { node, _ in
+                guard let e = node as? SKEmitterNode else { return }
+                e.particleBirthRate *= k
+                e.particleLifetime /= k
+                e.particleLifetimeRange /= k
+                e.particleSpeed *= k
+                e.particleSpeedRange *= k
+                e.xAcceleration *= k * k
+                e.yAcceleration *= k * k
+                e.particleAlphaSpeed *= k
+                e.particleScaleSpeed *= k
+                e.particleRotationSpeed *= k
+                e.resetSimulation()
+                e.advanceSimulationTime(25 / self.timeScale)
+            }
+        }
+    }
 
     init(scene: VibeScene, size: CGSize = CGSize(width: 1920, height: 1080)) {
         self.vibeScene = scene

@@ -1,0 +1,15 @@
+{
+  "tune": "Faith of Our Fathers",
+  "slug": "faith-of-our-fathers",
+  "source_title": "Hymnal for American Youth",
+  "source_editor_or_publisher": "H. Augustine Smith, ed.; New York: The Century Co.",
+  "source_year": 1919,
+  "source_number_or_page": "No. 269, p. 227",
+  "source_is_hymnal": true,
+  "scan_url": "https://archive.org/details/hymnalforamerica00smit/page/n254/mode/1up; https://hymnary.org/page/fetch/HUCD1916/346/high",
+  "transcription": "self-transcribed from scan",
+  "transcription_license": "Public domain: melody-only transcription made directly from a pre-1926 printed edition; the underlying melody is public domain and no copyrightable editorial content is reproduced.",
+  "license_evidence_url": "https://archive.org/details/hymnalforamerica00smit",
+  "notes": "Tune ST. CATHERINE by Henry F. Hemy, adapted with refrain by J. G. Walton; the 1919 page credits 'Frederick W. Faber, 1849' (words) and 'Henry F. Hemy and J. G. Walton, 1874' (music). The 1916 printing below dates them Hemy 1865 / Walton 1871. G major, 3/4, no pickup; 24 bars: verse (16 bars) then refrain 'Faith of our fathers, holy faith, We will be true to thee till death' (8 bars), as printed. Soprano line transcribed from leaf n254 (printed p. 227); every pitch re-read a second time at 3-4x zoom against staff-position overlays and pixel profiles. Printed slurs (two-note melismas on 'fa-thers', 'liv-ing', 'fire', 'hearts', 'high', 'glo-rious') are not marked in the ABC; the printed Amen (G-G, dotted halves) is omitted. Cross-checked note-for-note against a second pre-1926 printing of the same tune, Hymns of the United Church (1916), No. 393 'St. Catherine' (text 'Jesus, thy boundless love to me', credits Hemy 1865 / alt. Walton 1871), p. 346, hymnary.org scan HUCD1916/346: the melody agrees in every pitch and rhythm.",
+  "confidence": "high"
+}

@@ -9,7 +9,7 @@ enum FireShader {
         shader.uniforms = [
             SKUniform(name: "u_intensity", float: intensity),
             SKUniform(name: "u_seed", float: seed),
-            // The scene's own clock (see AmbientScene), not u_time, so it honours timeScale.
+            // The scene's own clock (see AmbientScene), not u_time, so it's driven like everything else.
             SKUniform(name: "u_clock", float: 0),
         ]
         return shader

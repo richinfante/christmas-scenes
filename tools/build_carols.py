@@ -36,6 +36,10 @@ TUNES = {
     "jingle-bells": ("jingleBells", 0.26),
     "up-on-the-housetop": ("upOnTheHousetop", 0.28),
     "jolly-old-saint-nicholas": ("jollyOldSaintNick", 0.36),
+    "dance-of-the-sugar-plum-fairy": ("sugarPlumFairy", 0.4),
+    "the-holly-and-the-ivy": ("hollyAndIvy", 0.34),
+    "faith-of-our-fathers": ("faithOfOurFathers", 0.3),
+    "carol-of-the-bells": ("carolOfTheBells", 0.28),
 }
 
 

@@ -1,0 +1,15 @@
+{
+  "tune": "Carol of the Bells (Shchedryk)",
+  "slug": "carol-of-the-bells",
+  "source_title": "Muzychni tvory (Музичні твори), Zbirnyk 3",
+  "source_editor_or_publisher": "M. Leontovych; Kyiv: Knyhospilka (Книгоспілка), printed by Trest 'Kyiv-Druk', 7th printing house",
+  "source_year": 1924,
+  "source_number_or_page": "No. 25 'Shchedryk' (Щедрик), pp. 28-29 (bars 1-33)",
+  "source_is_hymnal": false,
+  "scan_url": "https://viewer.rsl.ru/rsl01004467463?page=28;https://viewer.rsl.ru/rsl01004467463?page=29",
+  "transcription": "self-transcribed from scan",
+  "transcription_license": "Public domain: melody-only transcription made directly from a 1924 printing of Leontovych's choral arrangement (Leontovych died in 1921). The 1936 Wilhousky English lyrics and arrangement are not used; no lyrics are included. Chord symbols are our own reduction of the printed lower voices.",
+  "license_evidence_url": "https://search.rsl.ru/ru/record/01004467463",
+  "notes": "Date: the cover (scan page 1) reads 'Книгоспілка 1924'; the verso (scan page 2) carries the imprint 'Д. У. Д. № 4050' and 'Трест Київ-Друк 7-а друк.'; the Russian State Library catalogue and its Europeana record (https://www.europeana.eu/item/9200474/BibliographicResource_3000149428943) both give 1924, publisher Knyhospilka, 29 pp., public-domain mark. G minor (2 flats), 3/4, as printed; no tempo is printed, so Q:1/4=120 is editorial. Bar 1 is the solo opening ('Один'), followed by the repeat sign; bars 2-32 follow; bar 33 is the first-ending bar ('Щедрик, щедрик'), which closes on G minor. The repeat and the second ending (p. 29, last system) are not written out. The soprano line includes the ostinato (bars 1-16 and 29-33), its version a third higher (bars 17-20), the forte bars 21-24 (G-G-G-F-Eb, D-D-D-C-Bb, C-C-C-D-C, G-G-G-G; in bars 21-23 the last beat is two slurred eighths), and the rising D-E natural-F sharp-G-A-Bb scale of bars 25 and 27. In bar 24 soprano and alto are in unison on G4. Chords are one per bar and simplified to root + m/7: bars 5-12 have only two or three voices (alto entering bar 5, tenor bar 9), so those chords are inferred from the alto's descending line (G-F-Eb-D twice) and the tenor; bar 16 (G-C-G-Bb, no Eb) is written Cm7; bar 18 (bass G, tenor E natural, alto Bb, soprano D) is written C7; bars 25 and 27 (D pedal under the scale, tenor singing the ostinato) are written Gm. Uncertain readings: the alto in bar 32 reads Eb4 (it could be D4, which would change nothing in the soprano), and the tenor/bass reading of bars 13-16 and 21-24 is from a 150-dpi scan. Every soprano pitch was read twice against the scan at 6-10x zoom. This 1924 text is Leontovych's arrangement as published three years after his death; it was not compared with the earlier 1918-1921 Kyiv/Kharkiv printings, which I could not find online.",
+  "confidence": "high"
+}
